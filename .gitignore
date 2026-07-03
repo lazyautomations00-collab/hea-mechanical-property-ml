@@ -1,0 +1,31 @@
+# --- excluded from the public repository ---
+
+# Unpublished manuscript (PDF + LaTeX source) — not shared until publication
+elsevier_cas_manuscript/
+manuscript/
+output/
+
+# Downloaded third-party papers (copyright — cannot be redistributed)
+literature/pdfs/
+
+# Elsevier CAS LaTeX template bundle (obtain from Elsevier directly)
+template/
+
+# Temporary / working files
+tmp/
+notes/
+
+# Trained model binaries (large, regenerable by running the scripts)
+experiments/
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

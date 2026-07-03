@@ -1,0 +1,5 @@
+target,interval,coverage,mean_interval_width,n_test,model
+HV,tree_5_95_percentile,0.9183673469387755,349.1426861030125,98,VotingEnsemble
+YS_MPa,tree_5_95_percentile,0.7791164658634538,1073.1232550947132,249,VotingEnsemble
+UTS_MPa,tree_5_95_percentile,0.7991071428571429,1283.716743818717,224,VotingEnsemble
+Elongation_pct,tree_5_95_percentile,0.8407079646017699,48.43659518300038,226,VotingEnsemble

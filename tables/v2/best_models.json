@@ -1,0 +1,10 @@
+{
+  "HV|composition": "VotingEnsemble",
+  "HV|full": "VotingEnsemble",
+  "YS_MPa|composition": "ExtraTrees",
+  "YS_MPa|full": "XGBoost",
+  "UTS_MPa|composition": "ExtraTrees",
+  "UTS_MPa|full": "VotingEnsemble",
+  "Elongation_pct|composition": "ExtraTrees",
+  "Elongation_pct|full": "ExtraTrees"
+}

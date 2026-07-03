@@ -1,0 +1,9 @@
+target,variant,model,r2_mean,r2_std
+HV,composition,VotingEnsemble,0.6502429009868368,0.09885203584573242
+HV,composition+physics,VotingEnsemble,0.6595325605536518,0.09506812375505258
+YS_MPa,composition,ExtraTrees,0.13338107993698162,0.15047219355916452
+YS_MPa,composition+physics,ExtraTrees,0.13609257617166082,0.15206573489243694
+UTS_MPa,composition,ExtraTrees,0.30993161644912304,0.09983929526854332
+UTS_MPa,composition+physics,ExtraTrees,0.30573200379726273,0.10137635892493368
+Elongation_pct,composition,ExtraTrees,0.15895094749447364,0.06770763557002708
+Elongation_pct,composition+physics,ExtraTrees,0.15585538992904602,0.0771205261290624

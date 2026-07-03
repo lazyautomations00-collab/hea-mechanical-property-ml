@@ -1,0 +1,5 @@
+target,n_records,n_families,median,iqr_lo,iqr_hi
+HV,530,135,479.15,319.5,624.75
+YS_MPa,1067,150,822.0,408.0,1260.0
+UTS_MPa,539,93,1004.0,674.625,1456.0
+Elongation_pct,619,110,27.9,10.7,50.0
